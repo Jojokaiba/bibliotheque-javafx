@@ -1,0 +1,6 @@
+com\biblio\javafxcrud\model\Book.class
+module-info.class
+com\biblio\javafxcrud\BibliothequeController.class
+com\biblio\javafxcrud\data\DBConnection.class
+com\biblio\javafxcrud\App.class
+com\biblio\javafxcrud\data\AppQuery.class
